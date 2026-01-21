@@ -1,0 +1,5 @@
+weather,avg_temp,avg_humidity,avg_wind
+Rainy,22.571428571428573,64.0,5.0
+Cloudy,22.5,65.0,6.0
+Sunny,21.5,64.0,5.0
+Clear,21.428571428571427,65.0,6.0

@@ -1,0 +1,11 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Power Automate Integration Ready</h1>
+<p>JSON file created: fabric_data_export_20260121_100506.json</p>
+<p>File saved in: abfss://DA_Engineering_Trial@onelake.dfs.fabric.microsoft.com/DA_Engineering_Lakehouse.Lakehouse/Files/Demonstrate</p>
+<p>Ready for Power Automate flow setup.</p>
+</body>
+</html>
+
